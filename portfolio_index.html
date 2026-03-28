@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Kumar — Full Stack Developer Portfolio. Building modern web apps with React, Node.js, and MongoDB."/>
+<meta name="keywords" content="Full Stack Developer, React, Node.js, Portfolio, Web Developer India"/>
+<title>Kumar — Full Stack Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="portfolio_style.css"/>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <div class="nav-logo">Kumar<span>.</span>dev</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="resume.pdf" download>Resume</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Hire Me</a>
+    <button class="burger" id="burger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" onclick="toggleMenu()">About</a>
+    <a href="#skills" onclick="toggleMenu()">Skills</a>
+    <a href="#projects" onclick="toggleMenu()">Projects</a>
+    <a href="resume.pdf" onclick="toggleMenu()" download>Resume</a>
+    <a href="#contact" onclick="toggleMenu()">Contact</a>
+  </div>
+</nav>
+
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-tag"><span class="pulse-dot"></span> Available for work</div>
+    <h1 class="hero-title">Hi, I'm <span class="highlight">Kumar</span><br/><span class="typed-role" id="typedRole"></span></h1>
+    <p class="hero-desc">I build fast, scalable, and beautiful web applications — front to back. Turning complex problems into elegant, user-friendly solutions.</p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn-primary">View My Work</a>
+      <a href="#contact" class="btn-ghost">Let's Talk →</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">15+</span><span class="stat-label">Projects</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-num">2+</span><span class="stat-label">Years Exp.</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Clients</span></div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="avatar-wrap">
+      <div class="avatar-circle"><span>👨‍💻</span></div>
+      <div class="ring r1"></div>
+      <div class="ring r2"></div>
+    </div>
+    <div class="tech-pill tp1">⚛️ React</div>
+    <div class="tech-pill tp2">🟢 Node.js</div>
+    <div class="tech-pill tp3">🍃 MongoDB</div>
+    <div class="tech-pill tp4">🐍 Python</div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-left fade-in">
+        <div class="sec-label">Who I Am</div>
+        <h2 class="sec-title">About Me</h2>
+        <p class="about-p">I'm a passionate Full Stack Developer based in Bangalore, India. I specialize in building scalable web applications — clean UIs, robust APIs, and solid databases. Currently pursuing B.Tech in Computer Science.</p>
+        <p class="about-p">I love solving real-world problems through code. I believe great software isn't just about functionality — it's about the experience it creates.</p>
+        <div class="detail-list">
+          <div class="dl-row"><span class="dl-key">📍 Location</span><span>Bangalore, India</span></div>
+          <div class="dl-row"><span class="dl-key">🎓 Education</span><span>B.Tech CSE (2022–2026)</span></div>
+          <div class="dl-row"><span class="dl-key">💼 Status</span><span class="open-tag">Open to Work</span></div>
+          <div class="dl-row"><span class="dl-key">🌐 Languages</span><span>English, Hindi, Telugu</span></div>
+        </div>
+        <a href="resume.pdf" class="btn-primary mt" download>Download Resume</a>
+      </div>
+      <div class="about-right fade-in">
+        <div class="card-grid2">
+          <div class="mini-card"><div class="mc-ico">🚀</div><div class="mc-title">Fast Delivery</div><div class="mc-sub">Clean code, shipped on time.</div></div>
+          <div class="mini-card"><div class="mc-ico">🎨</div><div class="mc-title">Great Design</div><div class="mc-sub">Pixel-perfect UIs users love.</div></div>
+          <div class="mini-card"><div class="mc-ico">🔒</div><div class="mc-title">Secure Code</div><div class="mc-sub">Security-first in every project.</div></div>
+          <div class="mini-card"><div class="mc-ico">📱</div><div class="mc-title">Responsive</div><div class="mc-sub">Works perfectly on all screens.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="dark-section">
+  <div class="container">
+    <div class="sec-label center">What I Know</div>
+    <h2 class="sec-title center">Skills & Technologies</h2>
+    <p class="sec-sub center">A full stack toolkit for building modern, production-ready applications.</p>
+    <div class="skill-tabs">
+      <button class="sk-tab active" onclick="showSkills('frontend',this)">Frontend</button>
+      <button class="sk-tab" onclick="showSkills('backend',this)">Backend</button>
+      <button class="sk-tab" onclick="showSkills('tools',this)">Tools</button>
+    </div>
+    <div class="skill-panel active" id="frontend">
+      <div class="sk-grid">
+        <div class="sk-card"><span class="sk-ico">⚛️</span><span class="sk-name">React.js</span><div class="sk-bar"><div class="sk-fill" style="--w:90%"></div></div><span class="sk-pct">90%</span></div>
+        <div class="sk-card"><span class="sk-ico">📄</span><span class="sk-name">HTML5</span><div class="sk-bar"><div class="sk-fill" style="--w:95%"></div></div><span class="sk-pct">95%</span></div>
+        <div class="sk-card"><span class="sk-ico">🎨</span><span class="sk-name">CSS3 / Tailwind</span><div class="sk-bar"><div class="sk-fill" style="--w:88%"></div></div><span class="sk-pct">88%</span></div>
+        <div class="sk-card"><span class="sk-ico">⚡</span><span class="sk-name">JavaScript ES6+</span><div class="sk-bar"><div class="sk-fill" style="--w:85%"></div></div><span class="sk-pct">85%</span></div>
+        <div class="sk-card"><span class="sk-ico">🔼</span><span class="sk-name">Next.js</span><div class="sk-bar"><div class="sk-fill" style="--w:75%"></div></div><span class="sk-pct">75%</span></div>
+        <div class="sk-card"><span class="sk-ico">🟦</span><span class="sk-name">TypeScript</span><div class="sk-bar"><div class="sk-fill" style="--w:70%"></div></div><span class="sk-pct">70%</span></div>
+      </div>
+    </div>
+    <div class="skill-panel" id="backend">
+      <div class="sk-grid">
+        <div class="sk-card"><span class="sk-ico">🟢</span><span class="sk-name">Node.js</span><div class="sk-bar"><div class="sk-fill" style="--w:85%"></div></div><span class="sk-pct">85%</span></div>
+        <div class="sk-card"><span class="sk-ico">🚂</span><span class="sk-name">Express.js</span><div class="sk-bar"><div class="sk-fill" style="--w:82%"></div></div><span class="sk-pct">82%</span></div>
+        <div class="sk-card"><span class="sk-ico">🐍</span><span class="sk-name">Python</span><div class="sk-bar"><div class="sk-fill" style="--w:78%"></div></div><span class="sk-pct">78%</span></div>
+        <div class="sk-card"><span class="sk-ico">🍃</span><span class="sk-name">MongoDB</span><div class="sk-bar"><div class="sk-fill" style="--w:80%"></div></div><span class="sk-pct">80%</span></div>
+        <div class="sk-card"><span class="sk-ico">🐬</span><span class="sk-name">MySQL</span><div class="sk-bar"><div class="sk-fill" style="--w:75%"></div></div><span class="sk-pct">75%</span></div>
+        <div class="sk-card"><span class="sk-ico">🔌</span><span class="sk-name">REST APIs</span><div class="sk-bar"><div class="sk-fill" style="--w:88%"></div></div><span class="sk-pct">88%</span></div>
+      </div>
+    </div>
+    <div class="skill-panel" id="tools">
+      <div class="sk-grid">
+        <div class="sk-card"><span class="sk-ico">🐙</span><span class="sk-name">Git & GitHub</span><div class="sk-bar"><div class="sk-fill" style="--w:90%"></div></div><span class="sk-pct">90%</span></div>
+        <div class="sk-card"><span class="sk-ico">🐳</span><span class="sk-name">Docker</span><div class="sk-bar"><div class="sk-fill" style="--w:65%"></div></div><span class="sk-pct">65%</span></div>
+        <div class="sk-card"><span class="sk-ico">☁️</span><span class="sk-name">AWS / Vercel</span><div class="sk-bar"><div class="sk-fill" style="--w:70%"></div></div><span class="sk-pct">70%</span></div>
+        <div class="sk-card"><span class="sk-ico">🎭</span><span class="sk-name">Figma</span><div class="sk-bar"><div class="sk-fill" style="--w:72%"></div></div><span class="sk-pct">72%</span></div>
+        <div class="sk-card"><span class="sk-ico">🧪</span><span class="sk-name">Jest / Testing</span><div class="sk-bar"><div class="sk-fill" style="--w:68%"></div></div><span class="sk-pct">68%</span></div>
+        <div class="sk-card"><span class="sk-ico">🔍</span><span class="sk-name">SEO Basics</span><div class="sk-bar"><div class="sk-fill" style="--w:75%"></div></div><span class="sk-pct">75%</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="container">
+    <div class="sec-label">What I've Built</div>
+    <h2 class="sec-title">Featured Projects</h2>
+    <p class="sec-sub">Real-world projects with live demos and GitHub source code.</p>
+    <div class="proj-grid">
+      <div class="proj-card featured-card fade-in">
+        <div class="feat-badge">⭐ Featured</div>
+        <div class="proj-ico">🛒</div>
+        <h3 class="proj-title">ShopEasy — E-Commerce Platform</h3>
+        <p class="proj-desc">Full-stack e-commerce app with product listings, cart, Razorpay payments, and admin dashboard.</p>
+        <div class="proj-tags"><span>React</span><span>Node.js</span><span>MongoDB</span><span>Razorpay</span></div>
+        <div class="proj-btns"><a href="#" class="pb-demo">Live Demo →</a><a href="#" class="pb-gh">GitHub ↗</a></div>
+      </div>
+      <div class="proj-card fade-in">
+        <div class="proj-ico">💬</div>
+        <h3 class="proj-title">ChatFlow — Real-Time Chat</h3>
+        <p class="proj-desc">Real-time messaging with rooms, DMs, online indicators and emoji reactions using Socket.io.</p>
+        <div class="proj-tags"><span>Socket.io</span><span>Express</span><span>React</span><span>JWT</span></div>
+        <div class="proj-btns"><a href="#" class="pb-demo">Live Demo →</a><a href="#" class="pb-gh">GitHub ↗</a></div>
+      </div>
+      <div class="proj-card fade-in">
+        <div class="proj-ico">📊</div>
+        <h3 class="proj-title">TaskBoard — Project Manager</h3>
+        <p class="proj-desc">Kanban-style board with drag-and-drop, team collaboration, deadlines, and email notifications.</p>
+        <div class="proj-tags"><span>Next.js</span><span>Prisma</span><span>MySQL</span><span>NodeMailer</span></div>
+        <div class="proj-btns"><a href="#" class="pb-demo">Live Demo →</a><a href="#" class="pb-gh">GitHub ↗</a></div>
+      </div>
+      <div class="proj-card fade-in">
+        <div class="proj-ico">🍕</div>
+        <h3 class="proj-title">Bitewave Café Website</h3>
+        <p class="proj-desc">Local restaurant site with interactive menu, gallery, order form. Built as a real client project.</p>
+        <div class="proj-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        <div class="proj-btns"><a href="#" class="pb-demo">Live Demo →</a><a href="#" class="pb-gh">GitHub ↗</a></div>
+      </div>
+      <div class="proj-card fade-in">
+        <div class="proj-ico">🤖</div>
+        <h3 class="proj-title">AI Study Buddy</h3>
+        <p class="proj-desc">AI assistant that summarizes notes, generates quizzes, and tracks study progress using GPT API.</p>
+        <div class="proj-tags"><span>Python</span><span>Flask</span><span>OpenAI API</span><span>React</span></div>
+        <div class="proj-btns"><a href="#" class="pb-demo">Live Demo →</a><a href="#" class="pb-gh">GitHub ↗</a></div>
+      </div>
+      <div class="proj-card fade-in">
+        <div class="proj-ico">📰</div>
+        <h3 class="proj-title">DevBlog — Developer Blog</h3>
+        <p class="proj-desc">SEO-optimized blog with markdown editor, tags, comments, and RSS feed for Google ranking.</p>
+        <div class="proj-tags"><span>Next.js</span><span>MDX</span><span>Tailwind</span><span>SEO</span></div>
+        <div class="proj-btns"><a href="#" class="pb-demo">Live Demo →</a><a href="#" class="pb-gh">GitHub ↗</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="resume" class="dark-section">
+  <div class="container">
+    <div class="sec-label center">My Journey</div>
+    <h2 class="sec-title center">Resume</h2>
+    <p class="sec-sub center">Education, work experience, and achievements.</p>
+    <div class="resume-cols">
+      <div class="resume-col">
+        <h3 class="col-head">🎓 Education</h3>
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-dot active"></div>
+            <div class="tl-body">
+              <div class="tl-year">2022 – 2026</div>
+              <div class="tl-role">B.Tech — Computer Science</div>
+              <div class="tl-org">VIT University, Vellore</div>
+              <div class="tl-info">CGPA: 8.7 / 10 · Focus on AI & Full Stack Development</div>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-body">
+              <div class="tl-year">2020 – 2022</div>
+              <div class="tl-role">Class XII — MPC</div>
+              <div class="tl-org">Narayana Junior College, Hyderabad</div>
+              <div class="tl-info">Score: 95.4% · Maths, Physics, Chemistry</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="resume-col">
+        <h3 class="col-head">💼 Experience</h3>
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-dot active"></div>
+            <div class="tl-body">
+              <div class="tl-year">Jun 2024 – Present</div>
+              <div class="tl-role">Frontend Developer Intern</div>
+              <div class="tl-org">TechSpark Solutions, Bangalore</div>
+              <div class="tl-info">Built React dashboards, improved load time by 40%, integrated REST APIs.</div>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-body">
+              <div class="tl-year">Dec 2023 – Feb 2024</div>
+              <div class="tl-role">Web Dev Intern</div>
+              <div class="tl-org">StartupNest (Remote)</div>
+              <div class="tl-info">Landing pages, email automation, WordPress CMS management.</div>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-body">
+              <div class="tl-year">2023</div>
+              <div class="tl-role">Freelance Developer</div>
+              <div class="tl-org">Self-employed</div>
+              <div class="tl-info">Built 5+ websites for local businesses, managed full project lifecycle.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="dl-row-center">
+      <a href="resume.pdf" class="btn-primary" download="Kumar_Resume.pdf">📄 Download Resume (PDF)</a>
+    </div>
+  </div>
+</section>
+
+<section id="declaration" style="padding: 60px 0; text-align: center; background: #fafafa;">
+  <div class="container">
+    <div class="declaration-box" style="max-width: 700px; margin: 0 auto; border-top: 2px solid #eee; padding-top: 30px;">
+      <h3 style="font-family: 'Syne', sans-serif; margin-bottom: 15px; text-transform: uppercase; letter-spacing: 1px;">Declaration</h3>
+      <p style="font-style: italic; color: #666; font-size: 1.1rem; line-height: 1.6;">
+        "I hereby declare that all the information provided above is true and correct to the best of my knowledge and belief."
+      </p>
+      <div style="margin-top: 30px; display: flex; justify-content: space-between; color: #888; font-size: 0.95rem; font-family: 'DM Sans', sans-serif;">
+        <span><strong>Place:</strong> Bangalore, India</span>
+        <span><strong>Date:</strong> 28th March 2026</span>
+      </div>
+      <p style="margin-top: 25px; font-weight: 700; font-size: 1.2rem; font-family: 'Syne', sans-serif;">(Kumar)</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="sec-label center">Get In Touch</div>
+    <h2 class="sec-title center">Contact Me</h2>
+    <p class="sec-sub center">Have a project idea or a job offer? My inbox is always open.</p>
+    <div class="contact-layout">
+      <div class="contact-left">
+        <div class="ci-row"><div class="ci-ico">📧</div><div><div class="ci-lbl">Email</div><div class="ci-val">kumar@gmail.com</div></div></div>
+        <div class="ci-row"><div class="ci-ico">📱</div><div><div class="ci-lbl">Phone / WhatsApp</div><div class="ci-val">+91 98765 43210</div></div></div>
+        <div class="ci-row"><div class="ci-ico">💼</div><div><div class="ci-lbl">LinkedIn</div><div class="ci-val">linkedin.com/in/kumar</div></div></div>
+        <div class="ci-row"><div class="ci-ico">🐙</div><div><div class="ci-lbl">GitHub</div><div class="ci-val">github.com/kumar</div></div></div>
+        <div class="avail-badge"><span class="avail-dot"></span>Available for freelance & full-time roles</div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <div class="form-field">
+            <label>Your Name *</label>
+            <input type="text" id="fname" placeholder="John Smith" required/>
+          </div>
+          <div class="form-field">
+            <label>Email Address *</label>
+            <input type="email" id="femail" placeholder="john@example.com" required/>
+          </div>
+        </div>
+        <div class="form-field">
+          <label>Subject</label>
+          <select id="fsubject">
+            <option value="">Select a topic...</option>
+            <option>Freelance Project</option>
+            <option>Job / Internship Offer</option>
+            <option>Collaboration</option>
+            <option>General Inquiry</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label>Message *</label>
+          <textarea id="fmessage" placeholder="Tell me about your project or opportunity..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary submit-btn">Send Message →</button>
+        <div id="form-success" style="display:none;" class="form-success">✅ Message sent! I'll reply within 24 hours.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">Kumar<span>.</span>dev</div>
+    <p>Built with HTML, CSS & JavaScript · Hosted on GitHub Pages</p>
+    <div class="footer-links">
+      <a href="#">GitHub</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">Twitter</a>
+    </div>
+  </div>
+  <div class="footer-copy">© 2026 Kumar. All rights reserved.</div>
+</footer>
+
+<script src="portfolio_script.js"></script>
+</body>
+</html>
